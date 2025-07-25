@@ -1,0 +1,27 @@
+my full name is Mohammad Rizwana. My professional titile role is full stack java developer and full stack web development  .I am a passionate and goal-driven fresher with strong skills in Full Stack Java Development and Web Development. I have successfully completed internships that allowed me to apply my technical knowledge in real-world scenarios and strengthen my problem-solving abilities. I enjoy building dynamic and responsive web applications, and I’m always eager to learn and grow in a collaborative tech environment. My goal is to contribute to impactful projects and continue evolving as a full-stack developer.
+my skills-programming language c , java ,full stack web developemnet-(react frame work ),springboot,database-mysql and mongodb(needed in the project),core-operating system and computer networks;my contact infor: my phone number :9963628866 my gmailid:rizwanarizzu1516@gmail.com,vishakhapatnam; I have done few projects the recent one is anime tracker-🔹 Developed a responsive web application to manage and track anime and TV series progress with category filters (Watching, Completed, On-Hold, Dropped, Plan to Watch).  
+🔹 Built using React.js (frontend), Node.js/Express.js (backend), and MySQL (database).  
+🔹 Integrated search functionality and detailed anime info display using third-party APIs.  
+🔹 Implemented user authentication with JWT, allowing secure login and personalized watchlists.  
+🔹 Designed clean UI with theme toggle (dark/light), toast notifications, and mobile responsiveness.  
+🔹 Added interactive features like episode reminders, reviews, clubs/discussions, and polls.  
+🔹 Managed state using React hooks and optimized backend routes for performance and scalability.
+ the other one is-Pg life-🔹 Developed a dynamic web application to help students and working professionals find PGs and hostels based on city, budget, and amenities.  
+🔹 Created user-friendly frontend using HTML, CSS, Bootstrap, and JavaScript for responsive design.  
+🔹 Implemented backend logic using PHP and MySQL to handle user registration, login, PG listings, and search filters.  
+🔹 Designed an admin panel to add/edit/delete PG details and manage user accounts.  
+🔹 Integrated features like image galleries, Google Maps embedding, and gender-based PG filtering.  
+🔹 Focused on real-time search, location-based filtering, and clean user interface for better UX.
+the third one is-videolibrary management -🔹 Developed a web-based application to manage a collection of videos with functionalities for adding, viewing, editing, and deleting video records.  
+🔹 Built using Spring Boot (Java), Thymeleaf for frontend templating, and MySQL for database storage.  
+🔹 Implemented CRUD operations for managing video metadata including title, genre, director, release date, and description.  
+🔹 Designed a responsive and clean UI with user-friendly navigation and validation features.  
+🔹 Utilized Spring Data JPA for seamless database interaction and efficient query handling.  
+🔹 Focused on modular architecture, code reusability, and performance optimization.
+other one -student attendace management-🔹 Developed a web-based application to manage and track student attendance records efficiently.  
+🔹 Built using JSP and MySQL, with HTML and CSS for frontend design and JDBC for database connectivity.  
+🔹 Implemented modules for adding students, marking daily attendance, viewing attendance reports, and updating records.  
+🔹 Enabled admin login to securely access and manage attendance data.  
+🔹 Designed user-friendly forms for real-time data entry and retrieval.  
+🔹 Ensured data accuracy and consistency using form validations and backend logic.
+my work experience -i have done 2 internships -the first one is in Internshala ,and the other one is in Launched Global a banglore company (online internship).if u want me to provide the certificates i will.. my education details: I am currently pursuing my graduation in Anil neerukonda institute of technology and sciences 2022-2026 in vishakhapatnam.. These are my details still u want more just ask me i will prompt it to u
